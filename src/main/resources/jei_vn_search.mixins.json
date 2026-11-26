@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "com.jeivnsearch.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.jeivnsearch.mixin.JeiVnSearchMixinPlugin",
+  "client": [
+    "TranslatorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
