@@ -1,4 +1,4 @@
-# JEI Vietnamese Search (`jei_vn_search`)
+# JEI Vietnamese Search (`jei_easy_search_vn`)
 
 Mod Minecraft nhỏ sử dụng NeoForge 26.1.2 và Mixin để mở rộng khả năng tìm kiếm của **Just Enough Items (JEI)**, cho phép tìm vật phẩm, công thức, tooltip, tab sáng tạo bằng **tiếng Việt không dấu** trong khi vẫn giữ nguyên dấu tiếng Việt hiển thị trong game.
 
